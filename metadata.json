@@ -1,0 +1,6 @@
+{
+  "name": "Tiếng Việt 1",
+  "description": "Ứng dụng ôn luyện Tiếng Việt lớp 1 Học kì 1 với 14 bộ đề thi gồm điền vần, nối ô chữ, nối hình, luyện đọc và tập viết vở ô ly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
